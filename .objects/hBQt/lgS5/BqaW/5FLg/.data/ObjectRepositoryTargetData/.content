@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="p2ocqKOPTUab_-02oZ3gQA" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" CVScreenId="851ff052-5130-406c-ad7f-fae1e862d089" CvElementArea="325, 151, 74, 23" CvTextArea="353, 157, 17, 11" CvTextArgument="No" CvType="Button" DesignTimeRectangle="325, 151, 75, 23" ElementType="Button" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;wnd title='No' aaname='No' cls='Button' /&gt;" Guid="cf706809-528c-46eb-ac6a-d6e6e762f005" ScopeSelectorArgument="&lt;wnd app='saplogon.exe' cls='#32770' title='SAP GUI for Windows*' /&gt;" SearchSteps="Selector, CV" Version="V6" WaitForReadyArgument="Complete">
+      <imageRef attrName="InformativeScreenshot" originalValue="2f7009bf6c94b85737970e6456da1ff4.png" xmlns="">0QOdW6QQaMU2o9113tsnw1Q</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

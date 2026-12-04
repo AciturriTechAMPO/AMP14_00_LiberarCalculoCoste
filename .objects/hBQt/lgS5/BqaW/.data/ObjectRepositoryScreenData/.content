@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryScreenData ContentHash="2eCVxHxgwkW7jd4o5kSg8g" Reference="QIwDNHBmYkWUle_j6tfhqw/BqaWCqLTn06s8Ed2TceCfg" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:p="http://schemas.microsoft.com/netfx/2009/xaml/activities" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryScreenData.Data>
+    <TargetApp x:Key="TargetApp" Area="758, 452, 423, 192" ContentHash="sMtVm7Up-0mNEmHo4uGIzQ" IconBase64="iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAGjSURBVFhH7ZRLSwJRAIX9AQYtWo9ELQIVeu16/ZKgIgPbBoG1qrTIx6ibFm1q00oIIUiICodIemjuCooK0hHGDFPLwAcnrul4i7KxEdvMB2c3wzn3m4dKpaCg8N8AaAXQ9k9Rq46uU9z83kO0mVnYj0RvhLdwsQidaiMgXDLsBZqVDlcYTi4WyWQLA6VH0MwBna4w7H4+nnotlzdzACl3+PmYkMoNU69gdYDGEcSkex1GJyszToysbIOxn4nlRDvL8dFMtjD4qZwe0G4N4H6rC88etaz43P3onlmDxnoilts5Xki+UNppqgOOcSdjQNLTAp+7F1qjFYzFD4YNfWjn+Fg8nRv62ivSiAGkfMfZB71Y/ot2mkYM2HX1QD9lBmM+LJ28ov0pk69dTpAzgJyclGsNZmiWDmjt/GM6/7N2GvErsJ1ibHEWhrlRGEzSMmEah27aJpaTkzukaKep/gdCYFYDYJY5MBaJIdeSeyjtCSnaaRrxIyprj9ZdTpA7oKydr0s7jZwBFe2SX7jvOL/NeDcDwtVf4g0ngpI+NQUFBYUavANVAGrvlhHXUQAAAABJRU5ErkJggg==" Reference="QIwDNHBmYkWUle_j6tfhqw/BqaWCqLTn06s8Ed2TceCfg" Selector="&lt;wnd app='saplogon.exe' cls='#32770' title='SAP GUI for Windows*' /&gt;" Version="V2">
+      <TargetApp.Arguments>
+        <p:InArgument x:TypeArguments="x:String" />
+      </TargetApp.Arguments>
+      <TargetApp.FilePath>
+        <p:InArgument x:TypeArguments="x:String" />
+      </TargetApp.FilePath>
+      <TargetApp.WorkingDirectory>
+        <p:InArgument x:TypeArguments="x:String" />
+      </TargetApp.WorkingDirectory>
+      <imageRef attrName="InformativeScreenshot" originalValue="5f5ce2086d8c69fa6e35de9956f435ba.png" xmlns="">0s35fz_wX4U2SZW6ujNcUZA</imageRef>
+    </TargetApp>
+  </ObjectRepositoryScreenData.Data>
+</ObjectRepositoryScreenData>

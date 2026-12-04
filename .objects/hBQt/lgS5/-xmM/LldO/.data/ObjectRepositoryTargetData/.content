@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="mN3nKnIJOkKqm7hdxXS0ww" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" DesignTimeRectangle="70, 54, 315, 67" ElementType="Text" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;wnd title='PSA: auto logout (maximum user idle time exceeded)  Si es necesa*' aaname='PSA: auto logout (maximum user idle time exceeded)  Si es necesario, vuelva a establecer la conexión con el sistema  *Desea ver la descripción detallada del error*' cls='Static' /&gt;" Guid="87e5ed62-3b0e-49cb-b508-076cce2e5126" ScopeSelectorArgument="&lt;wnd app='saplogon.exe' cls='#32770' title='SAP GUI for Windows*' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Complete">
+      <imageRef attrName="InformativeScreenshot" originalValue="a35443fe6ba9082da747cb21e148f14f.png" xmlns="">0MzZVdjargEKvv42JYuSzQw</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">CheckState</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

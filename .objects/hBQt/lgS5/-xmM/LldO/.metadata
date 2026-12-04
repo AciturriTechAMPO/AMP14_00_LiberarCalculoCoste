@@ -1,0 +1,14 @@
+﻿{
+  "Name": "PSA auto logout (maxim…",
+  "Type": "Element",
+  "TaxonomyType": "Label",
+  "Id": "LldOYWxznUKCwcZ0ZKd5Zg",
+  "Reference": "QIwDNHBmYkWUle_j6tfhqw/LldOYWxznUKCwcZ0ZKd5Zg",
+  "ParentRef": "QIwDNHBmYkWUle_j6tfhqw/-xmMzsBt9EiQbTATgRdAEA",
+  "Created": "2026-12-04T19:49:39.2526543Z",
+  "Updated": "2026-12-04T19:49:39.2526543Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.19.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.10.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

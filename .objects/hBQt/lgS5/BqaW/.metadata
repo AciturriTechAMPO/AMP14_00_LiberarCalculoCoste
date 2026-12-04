@@ -1,0 +1,13 @@
+﻿{
+  "Name": "SAP GUI for Windows(1)",
+  "Type": "Screen",
+  "Id": "BqaWCqLTn06s8Ed2TceCfg",
+  "Reference": "QIwDNHBmYkWUle_j6tfhqw/BqaWCqLTn06s8Ed2TceCfg",
+  "ParentRef": "QIwDNHBmYkWUle_j6tfhqw/lgS5IfkQdkW3HLCGffvuiw",
+  "Created": "2026-12-04T20:15:39.3584494Z",
+  "Updated": "2026-12-04T20:15:39.3584494Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.19.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.10.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}
